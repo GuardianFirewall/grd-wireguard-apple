@@ -182,7 +182,7 @@ public class WireGuardAdapter {
             }
 
             let networkMonitor = NWPathMonitor()
-            networkMonitor.pathUpdateHandler = { [weak self] path in
+            networkMonitor.pathUpdateHandler = { [weak self = self] path in
                 self?.didReceivePathUpdate(path: path)
             }
             networkMonitor.start(queue: self.workQueue)
