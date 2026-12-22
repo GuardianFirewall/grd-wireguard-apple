@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 // Copyright © 2018-2021 WireGuard LLC. All Rights Reserved.
 
-#include "key.h"
-#include "x25519.h"
+#include <GRDWireGuardKit/key.h>
+#include <GRDWireGuardKit/x25519.h>
 #include <sys/types.h>
 
 
